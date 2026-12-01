@@ -248,5 +248,15 @@
     "pose": "pose3.png",
     "publicado": true,
     "permalink": "https://www.instagram.com/reel/DgXLsdguZra/"
+  },
+  {
+    "dia": "2026-12-01",
+    "id": "2026-12-01-6",
+    "nome": "Ofertas Shopee",
+    "loja": "Shopee",
+    "preco": 42.99,
+    "pose": "pose2.png",
+    "publicado": true,
+    "permalink": "https://www.instagram.com/reel/DgZwcfLBRe-/"
   }
 ]
