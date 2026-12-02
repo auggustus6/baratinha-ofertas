@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-01T07:22-03:00",
+ "atualizado_em": "2026-12-02T07:21-03:00",
  "ultimo_dia": "2026-12-01",
- "total": 101,
+ "total": 105,
  "produtos": [
   {
    "id": "2026-12-01-1",
@@ -107,6 +107,66 @@
    "link": "https://s.shopee.com.br/3B9Pbq9t8W",
    "loja": "Shopee",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mhbwmr71j9j9bd"
+  },
+  {
+   "id": "2026-12-01-8",
+   "data": "2026-12-01",
+   "lista": "volume",
+   "nome": "Kit Leggings Infantis Menina Cotton",
+   "curto": "Ofertas Shopee",
+   "categoria": "Infantil",
+   "preco": 29.99,
+   "preco_antigo": 90.88,
+   "desconto": 67,
+   "vendidos": 1305,
+   "link": "https://s.shopee.com.br/3B9Pnanqkj",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m5-mtl62eodcrnnc3"
+  },
+  {
+   "id": "2026-12-01-9",
+   "data": "2026-12-01",
+   "lista": "volume",
+   "nome": "Papete Feminina com Pérolas de Strass e Fivela",
+   "curto": "Ofertas Shopee",
+   "categoria": "Calçados",
+   "preco": 79.6,
+   "preco_antigo": 199.0,
+   "desconto": 60,
+   "vendidos": 5153,
+   "link": "https://s.shopee.com.br/8pnmY0b4nG",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mbsaq93mmr3b3c"
+  },
+  {
+   "id": "2026-12-01-10",
+   "data": "2026-12-01",
+   "lista": "volume",
+   "nome": "Jogo de Talheres Inox com Porta Talher 25 Peças Oliver Home",
+   "curto": "Ofertas Shopee",
+   "categoria": "Casa",
+   "preco": 19.9,
+   "preco_antigo": 60.3,
+   "desconto": 67,
+   "vendidos": 2455,
+   "link": "https://s.shopee.com.br/4VenrhskQH",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-ma9zgwvc7w6ub7"
+  },
+  {
+   "id": "2026-12-01-11",
+   "data": "2026-12-01",
+   "lista": "volume",
+   "nome": "Bermuda Masculina Tactel com Zíper Secagem Rápida Plus Size",
+   "curto": "Ofertas Shopee",
+   "categoria": "Moda Masculina",
+   "preco": 32.99,
+   "preco_antigo": 80.46,
+   "desconto": 59,
+   "vendidos": 1188,
+   "link": "https://s.shopee.com.br/2gD9gL8SQb",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820l7-muhxv6yt2mmbe2"
   },
   {
    "id": "2026-11-30-1",
