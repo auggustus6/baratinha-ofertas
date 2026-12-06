@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-05T09:21-03:00",
+ "atualizado_em": "2026-12-06T07:21-03:00",
  "ultimo_dia": "2026-12-05",
- "total": 89,
+ "total": 91,
  "produtos": [
   {
    "id": "2026-12-05-1",
@@ -137,6 +137,36 @@
    "link": "https://s.shopee.com.br/7VIVI5RXAV",
    "loja": "Shopee",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lk-mvgfs30d0wzl81"
+  },
+  {
+   "id": "2026-12-05-10",
+   "data": "2026-12-05",
+   "lista": "volume",
+   "nome": "Macacão Feminino Longo Regata Pantalona com Gola e Bolsos",
+   "curto": "Swiss Boutique",
+   "categoria": "Moda Feminina",
+   "preco": 78.9,
+   "preco_antigo": 202.31,
+   "desconto": 61,
+   "vendidos": 3683,
+   "link": "https://s.shopee.com.br/6An8H9Ma18",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lr-mn04hnv8ag3odb"
+  },
+  {
+   "id": "2026-12-05-11",
+   "data": "2026-12-05",
+   "lista": "volume",
+   "nome": "Smartwatch Q11 Esportivo Tela de Toque HD 1,83\"",
+   "curto": "Relógios ULTRA",
+   "categoria": "Tecnologia",
+   "preco": 78.8,
+   "preco_antigo": 148.68,
+   "desconto": 47,
+   "vendidos": 1245,
+   "link": "https://s.shopee.com.br/6An8H9aBwI",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mggfrhr6pgxx78"
   },
   {
    "id": "2026-12-04-1",
