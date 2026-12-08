@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-08T07:21-03:00",
+ "atualizado_em": "2026-12-08T09:21-03:00",
  "ultimo_dia": "2026-12-08",
- "total": 89,
+ "total": 91,
  "produtos": [
   {
    "id": "2026-12-08-1",
@@ -107,6 +107,36 @@
    "link": "https://s.shopee.com.br/6L6cXvUUdg",
    "loja": "Shopee",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mgnkm76ed8u8b2"
+  },
+  {
+   "id": "2026-12-08-8",
+   "data": "2026-12-08",
+   "lista": "volume",
+   "nome": "Watersy Garrafa Térmica Portátil 532 ml Aço Inox Sem BPA",
+   "curto": "Garrafa Térmica Inox 532 ml",
+   "categoria": "Casa",
+   "preco": 28.89,
+   "preco_antigo": 65.66,
+   "desconto": 56,
+   "vendidos": 2446,
+   "link": "https://s.shopee.com.br/6AnCUKfqnO",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lg-mvbay00lsiyq90"
+  },
+  {
+   "id": "2026-12-08-9",
+   "data": "2026-12-08",
+   "lista": "volume",
+   "nome": "Balões Natal 3D Decoração 125 cm Papai Noel com Base Boneco de Neve",
+   "curto": "Balão Papai Noel 3D 125 cm",
+   "categoria": "Natal",
+   "preco": 18.0,
+   "preco_antigo": 36.0,
+   "desconto": 50,
+   "vendidos": 1611,
+   "link": "https://s.shopee.com.br/4fyOhZuI7v",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820md-mu0uih4ktxq8da"
   },
   {
    "id": "2026-12-07-1",
