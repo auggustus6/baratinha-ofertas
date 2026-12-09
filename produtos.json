@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-08T09:21-03:00",
+ "atualizado_em": "2026-12-09T07:21-03:00",
  "ultimo_dia": "2026-12-08",
- "total": 91,
+ "total": 93,
  "produtos": [
   {
    "id": "2026-12-08-1",
@@ -137,6 +137,36 @@
    "link": "https://s.shopee.com.br/4fyOhZuI7v",
    "loja": "Shopee",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820md-mu0uih4ktxq8da"
+  },
+  {
+   "id": "2026-12-08-10",
+   "data": "2026-12-08",
+   "lista": "volume",
+   "nome": "Fone de Ouvido Bluetooth Sem Fio Q71 OWS Esportivo com Clipe",
+   "curto": "Fone Bluetooth Q71 OWS",
+   "categoria": "Tecnologia",
+   "preco": 42.8,
+   "preco_antigo": 147.59,
+   "desconto": 71,
+   "vendidos": 2946,
+   "link": "https://s.shopee.com.br/2BH4Bsx5Yb",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lx-mwftt60zd69t90"
+  },
+  {
+   "id": "2026-12-08-11",
+   "data": "2026-12-08",
+   "lista": "volume",
+   "nome": "Tênis Infantil Menina com LED Luz Sereia Club Happy",
+   "curto": "Tênis Infantil LED Sereia",
+   "categoria": "Calçados",
+   "preco": 67.9,
+   "preco_antigo": 199.71,
+   "desconto": 66,
+   "vendidos": 1360,
+   "link": "https://s.shopee.com.br/7KzALNqcRZ",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m6-mrhgxq5hh79ga2"
   },
   {
    "id": "2026-12-07-1",
