@@ -328,5 +328,15 @@
     "pose": "pose1.png",
     "publicado": true,
     "permalink": "https://www.instagram.com/reel/DgukiveBnes/"
+  },
+  {
+    "dia": "2026-12-12",
+    "id": "2026-12-12-13",
+    "nome": "Ohanastoree",
+    "loja": "Shopee",
+    "preco": 15.89,
+    "pose": "pose3.png",
+    "publicado": true,
+    "permalink": "https://www.instagram.com/reel/Dg4p9LqIh3_/"
   }
 ]
