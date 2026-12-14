@@ -348,5 +348,15 @@
     "pose": "pose1.png",
     "publicado": true,
     "permalink": "https://www.instagram.com/reel/Dg43s0oyNsL/"
+  },
+  {
+    "dia": "2026-12-14",
+    "id": "2026-12-14-2",
+    "nome": "C&A Estilus",
+    "loja": "Shopee",
+    "preco": 19.99,
+    "pose": "pose2.png",
+    "publicado": true,
+    "permalink": "https://www.instagram.com/reel/Dg7Ox5GM60a/"
   }
 ]
