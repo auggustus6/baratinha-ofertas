@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-17T07:22-03:00",
+ "atualizado_em": "2026-12-17T09:21-03:00",
  "ultimo_dia": "2026-12-17",
- "total": 79,
+ "total": 81,
  "produtos": [
   {
    "id": "2026-12-17-1",
@@ -107,6 +107,36 @@
    "link": "https://s.shopee.com.br/907c4u4L7c",
    "loja": "Shopee",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820ll-mrzripfx51jabd"
+  },
+  {
+   "id": "2026-12-17-8",
+   "data": "2026-12-17",
+   "lista": "volume",
+   "nome": "Mixer Elétrico 2 em 1 para Bebidas, Leite, Café e Clara de Ovo",
+   "curto": "Isabela Top",
+   "categoria": "Eletroportáteis",
+   "preco": 18.69,
+   "preco_antigo": 89.0,
+   "desconto": 79,
+   "vendidos": 12631,
+   "link": "https://s.shopee.com.br/2Vu8TjOVlQ",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rd48-lupf3z3a40mxf1"
+  },
+  {
+   "id": "2026-12-17-9",
+   "data": "2026-12-17",
+   "lista": "volume",
+   "nome": "Biquíni Cortininha Feminino Suplex Sem Bojo com Amarração Lateral",
+   "curto": "FG_Fashion",
+   "categoria": "Moda Feminina",
+   "preco": 19.8,
+   "preco_antigo": 39.6,
+   "desconto": 50,
+   "vendidos": 2550,
+   "link": "https://s.shopee.com.br/AAJZbp4XMn",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820ly-mtfp9oevt7ur79"
   },
   {
    "id": "2026-12-16-1",
