@@ -398,5 +398,15 @@
     "pose": "pose1.png",
     "publicado": true,
     "permalink": "https://www.instagram.com/reel/DhK5Q7_hEh4/"
+  },
+  {
+    "dia": "2026-12-21",
+    "id": "2026-12-21-1",
+    "nome": "Lily Space",
+    "loja": "Shopee",
+    "preco": 19.99,
+    "pose": "pose2.png",
+    "publicado": true,
+    "permalink": "https://www.instagram.com/reel/DhNeE1JhdpE/"
   }
 ]
