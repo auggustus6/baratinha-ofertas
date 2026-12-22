@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-21T09:21-03:00",
+ "atualizado_em": "2026-12-22T07:21-03:00",
  "ultimo_dia": "2026-12-21",
- "total": 94,
+ "total": 98,
  "produtos": [
   {
    "id": "2026-12-21-1",
@@ -137,6 +137,66 @@
    "link": "https://s.shopee.com.br/6AnX8RbgL0",
    "loja": "Shopee",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lh-mmjeakl5ezgg88"
+  },
+  {
+   "id": "2026-12-21-10",
+   "data": "2026-12-21",
+   "lista": "volume",
+   "nome": "Kit 4 Caixas de Cílios 5D W Cilciico para Extensão 0,07mm",
+   "curto": "Cilciico Brasil",
+   "categoria": "Beleza",
+   "preco": 24.99,
+   "preco_antigo": 71.4,
+   "desconto": 65,
+   "vendidos": 3252,
+   "link": "https://s.shopee.com.br/5frGvb43Vd",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lm-mvz0azyj0tfn21"
+  },
+  {
+   "id": "2026-12-21-11",
+   "data": "2026-12-21",
+   "lista": "volume",
+   "nome": "Kit 3 Mantas de Bebê Microfibra Soft Estampadas e Lisas",
+   "curto": "Turalim Enxovais",
+   "categoria": "Mãe e Bebê",
+   "preco": 40.9,
+   "preco_antigo": 70.52,
+   "desconto": 42,
+   "vendidos": 1315,
+   "link": "https://s.shopee.com.br/30qVkhNQ3Q",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820m2-mo45ncud8lj5bd"
+  },
+  {
+   "id": "2026-12-21-12",
+   "data": "2026-12-21",
+   "lista": "volume",
+   "nome": "Pipoqueira Elétrica Sem Óleo Rápida e Prática",
+   "curto": "Top trends",
+   "categoria": "Eletroportáteis",
+   "preco": 69.53,
+   "preco_antigo": 119.88,
+   "desconto": 42,
+   "vendidos": 1150,
+   "link": "https://s.shopee.com.br/2VuDYJLtca",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820l4-ms5msrhj6a6e13"
+  },
+  {
+   "id": "2026-12-21-13",
+   "data": "2026-12-21",
+   "lista": "volume",
+   "nome": "Blusa Regata Alcinha Casual Verão Suplex Poliamida com Forro",
+   "curto": "Oskley",
+   "categoria": "Moda Feminina",
+   "preco": 18.65,
+   "preco_antigo": 33.91,
+   "desconto": 45,
+   "vendidos": 4750,
+   "link": "https://s.shopee.com.br/9KkZbNO9Mp",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lh-mrgp2tovku115a"
   },
   {
    "id": "2026-12-20-1",
