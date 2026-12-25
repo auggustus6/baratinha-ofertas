@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-24T09:21-03:00",
+ "atualizado_em": "2026-12-25T07:22-03:00",
  "ultimo_dia": "2026-12-24",
- "total": 95,
+ "total": 99,
  "produtos": [
   {
    "id": "2026-12-24-1",
@@ -137,6 +137,66 @@
    "link": "https://s.shopee.com.br/W9FBxFwVr",
    "loja": "Shopee",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134211-7r98o-m8dek6luvd3l52"
+  },
+  {
+   "id": "2026-12-24-10",
+   "data": "2026-12-24",
+   "lista": "volume",
+   "nome": "Camisa de Compressão Masculina Poliamida Rash Guard Lisa",
+   "curto": "EQ Multimarcas",
+   "categoria": "Moda Masculina",
+   "preco": 27.99,
+   "preco_antigo": 121.7,
+   "desconto": 77,
+   "vendidos": 1570,
+   "link": "https://s.shopee.com.br/7VJ02Xi8oR",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-824ir-mpx01diao1lb06"
+  },
+  {
+   "id": "2026-12-24-11",
+   "data": "2026-12-24",
+   "lista": "volume",
+   "nome": "Top Fitness Feminino Alça Larga Suplex Alta Sustentação",
+   "curto": "RJ MODA FITNESS",
+   "categoria": "Esporte e Fitness",
+   "preco": 27.2,
+   "preco_antigo": 80.0,
+   "desconto": 66,
+   "vendidos": 1150,
+   "link": "https://s.shopee.com.br/5VXverycgg",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lv-mtfsajfbnlkwa0"
+  },
+  {
+   "id": "2026-12-24-12",
+   "data": "2026-12-24",
+   "lista": "volume",
+   "nome": "Garrafa Térmica Cabo Madeira para Café 1L",
+   "curto": "SELLNEEDS",
+   "categoria": "Casa",
+   "preco": 44.99,
+   "preco_antigo": 80.34,
+   "desconto": 44,
+   "vendidos": 5008,
+   "link": "https://s.shopee.com.br/AAJlEsoUUf",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820ma-mvd7eu0ozvuo27"
+  },
+  {
+   "id": "2026-12-24-13",
+   "data": "2026-12-24",
+   "lista": "volume",
+   "nome": "Kit 5 Cuecas Box Microfibra Lisa Sem Costura Polo Wear",
+   "curto": "UP UNDERWEAR",
+   "categoria": "Moda Masculina",
+   "preco": 61.9,
+   "preco_antigo": 92.39,
+   "desconto": 33,
+   "vendidos": 3152,
+   "link": "https://s.shopee.com.br/6q3JGl63sm",
+   "loja": "Shopee",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-23020-g46s4cjwjtnv79"
   },
   {
    "id": "2026-12-23-1",
