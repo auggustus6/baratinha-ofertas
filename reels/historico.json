@@ -438,5 +438,15 @@
     "pose": "pose1.png",
     "publicado": true,
     "permalink": "https://www.instagram.com/reel/DhVMcvfTeUV/"
+  },
+  {
+    "dia": "2026-12-25",
+    "id": "2026-12-25-3",
+    "nome": "Caixa Karaokê",
+    "loja": "Shopee",
+    "preco": 32.89,
+    "pose": "pose2.png",
+    "publicado": true,
+    "permalink": "https://www.instagram.com/reel/DhaIXn3Bryj/"
   }
 ]
