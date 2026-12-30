@@ -488,5 +488,15 @@
     "pose": "pose1.png",
     "publicado": true,
     "permalink": "https://www.instagram.com/reel/DhiEbDhNH41/"
+  },
+  {
+    "dia": "2026-12-30",
+    "id": "2026-12-30-3",
+    "nome": "Carregador Portátil",
+    "loja": "Shopee",
+    "preco": 69.99,
+    "pose": "pose2.png",
+    "publicado": true,
+    "permalink": "https://www.instagram.com/reel/DhkpPg9tEuY/"
   }
 ]
